@@ -1,16 +1,6 @@
-<?php 
-date_default_timezone_set('Asia/Jakarta');
-
-$servername = 'localhost';
-$username = 'root';
-$password = "";
-$db = "webdailyjournal";
-
-$conn = mysqli_connect($servername, $username, $password, $db);
+<?php
+$conn = new mysqli("localhost", "root", "", "webdailyjournal");
 
 if ($conn->connect_error) {
-    die("Connection failed : ". $conn->connect_error);
+    die("Koneksi gagal: " . $conn->connect_error);
 }
-
-//echo"Connected successfully<hr>";
-?>
